@@ -1,0 +1,3 @@
+# udi_interface is the PG3 Python SDK. Usually pre-installed by PG3 itself,
+# but listing it makes the dependency explicit.
+udi_interface>=3.0.48

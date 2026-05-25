@@ -1,0 +1,78 @@
+# nls.txt -- National Language Support strings for the Jewish Calendar plugin.
+# Format: KEY = display value
+#
+# Node-level strings:
+#   ND-<nodedef-id>-NAME = the display name of this node type
+#   ND-<nodedef-id>-ICON = which icon to show in the UI
+#
+# Per-driver labels:
+#   ST-<nodedef-id>-<driver-id>-NAME = label for that driver
+#
+# Per-driver value rendering (for boolean/enum drivers):
+#   <UOM>-<value> = string to display for that value (UOM-prefixed)
+#
+# Command labels:
+#   CMD-<id>-NAME = label
+
+# ============================== Node type =================================
+ND-jcal_ctrl-NAME = Jewish Calendar
+ND-jcal_ctrl-ICON = GenericCtl
+
+# ============================== Drivers ===================================
+ST-jcal_ctrl-ST-NAME   = Node Server Status
+ST-jcal_ctrl-GV0-NAME  = Shabbos
+ST-jcal_ctrl-GV1-NAME  = Yom Tov
+ST-jcal_ctrl-GV2-NAME  = Erev Yom Tov
+ST-jcal_ctrl-GV3-NAME  = Chol HaMoed
+ST-jcal_ctrl-GV4-NAME  = Fast Day
+ST-jcal_ctrl-GV5-NAME  = Chanukah
+ST-jcal_ctrl-GV6-NAME  = Chanukah Candle
+ST-jcal_ctrl-GV7-NAME  = Rosh Chodesh
+ST-jcal_ctrl-GV8-NAME  = Melacha Forbidden
+ST-jcal_ctrl-GV9-NAME  = Minutes to Candle Lighting
+ST-jcal_ctrl-GV10-NAME = Minutes to Havdalah
+ST-jcal_ctrl-GV11-NAME = Hebrew Day of Month
+ST-jcal_ctrl-GV12-NAME = Hebrew Month
+ST-jcal_ctrl-GV13-NAME = Holiday Code
+ST-jcal_ctrl-GV14-NAME = Next Holiday
+ST-jcal_ctrl-GV15-NAME = Next Holiday In (Days)
+ST-jcal_ctrl-GV16-NAME = Second Next Holiday
+ST-jcal_ctrl-GV17-NAME = Second Next Holiday In (Days)
+ST-jcal_ctrl-GV18-NAME = Third Next Holiday
+ST-jcal_ctrl-GV19-NAME = Third Next Holiday In (Days)
+
+# ============================== Commands ==================================
+CMD-jcal_ctrl-QUERY-NAME   = Query
+CMD-jcal_ctrl-REFRESH-NAME = Refresh Now
+
+# ============================== Holiday codes (UOM 25) ====================
+# These map the HolidayCode driver value to a readable label.
+25-0  = None
+25-1  = Rosh Hashana
+25-2  = Yom Kippur
+25-3  = Sukkot
+25-4  = Shmini Atzeret
+25-5  = Simchat Torah
+25-6  = Chanukah
+25-7  = Asara B'Tevet
+25-8  = Tu BiShvat
+25-9  = Purim
+25-10 = Shushan Purim
+25-11 = Pesach
+25-12 = Yom HaShoah
+25-13 = Yom HaZikaron
+25-14 = Yom HaAtzma'ut
+25-15 = Lag BaOmer
+25-16 = Yom Yerushalayim
+25-17 = Shavuot
+25-18 = Tzom Tammuz
+25-19 = Tish'a B'Av
+25-20 = Tu B'Av
+25-21 = Rosh Hashana LaBehemot
+25-22 = Erev Rosh Hashana
+25-23 = Erev Yom Kippur
+25-24 = Erev Sukkot
+25-25 = Erev Pesach
+25-26 = Erev Shavuot
+25-27 = Tzom Gedaliah
+25-28 = Rosh Chodesh

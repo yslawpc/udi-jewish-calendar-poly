@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  nodedef.xml - node definitions for the udi-jewish-calendar plugin.
+
+  Each <nodeDef> describes a node type that the plugin can create.
+  We only have one: the Jewish Calendar controller, which holds every
+  status flag as a status (<st>) driver.
+
+  Driver IDs (ST, GV0..GV13) MUST match the drivers list in
+  nodes/controller.py.
+
+  The editor attribute references entries in profile/editor/editor.xml
+  that define the UOM, range, and value rendering for each driver.
+-->
+<nodeDefs>
+  <nodeDef id="jcal_ctrl" nls="JCAL_CTRL">
+
+    <sts>
+      <st id="ST"   editor="bool"     />
+      <st id="GV0"  editor="bool"     />
+      <st id="GV1"  editor="bool"     />
+      <st id="GV2"  editor="bool"     />
+      <st id="GV3"  editor="bool"     />
+      <st id="GV4"  editor="bool"     />
+      <st id="GV5"  editor="bool"     />
+      <st id="GV6"  editor="chanukah" />
+      <st id="GV7"  editor="bool"     />
+      <st id="GV8"  editor="bool"     />
+      <st id="GV9"  editor="minutes"  />
+      <st id="GV10" editor="minutes"  />
+      <st id="GV11" editor="hdom"     />
+      <st id="GV12" editor="hmonth"   />
+      <st id="GV13" editor="holiday"  />
+      <st id="GV14" editor="holiday"  />
+      <st id="GV15" editor="daysaway" />
+      <st id="GV16" editor="holiday"  />
+      <st id="GV17" editor="daysaway" />
+      <st id="GV18" editor="holiday"  />
+      <st id="GV19" editor="daysaway" />
+    </sts>
+
+    <cmds>
+      <sends/>
+      <accepts>
+        <cmd id="QUERY"/>
+        <cmd id="REFRESH"/>
+      </accepts>
+    </cmds>
+
+  </nodeDef>
+</nodeDefs>

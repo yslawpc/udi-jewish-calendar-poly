@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  editor.xml - value ranges and UOM definitions referenced by nodedef.xml.
+
+  UOM values used here:
+    2  = boolean (True/False)
+    25 = raw integer (no scaling)
+    45 = minutes
+    56 = raw value (generic numeric)
+-->
+<editors>
+
+  <editor id="bool">
+    <range uom="2" subset="0-1" />
+  </editor>
+
+  <editor id="chanukah">
+    <range uom="56" subset="0-8" />
+  </editor>
+
+  <editor id="minutes">
+    <range uom="45" subset="-1-1440" />
+  </editor>
+
+  <editor id="hdom">
+    <range uom="56" subset="0-30" />
+  </editor>
+
+  <editor id="hmonth">
+    <range uom="56" subset="0-13" />
+  </editor>
+
+  <editor id="holiday">
+    <range uom="25" subset="0-100" />
+  </editor>
+
+  <editor id="daysaway">
+    <range uom="56" subset="0-365" />
+  </editor>
+
+</editors>

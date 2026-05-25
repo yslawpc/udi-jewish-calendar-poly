@@ -1,0 +1,20 @@
+{
+  "name": "Jewish Calendar",
+  "type": "python",
+  "shortPoll": 60,
+  "longPoll": 3600,
+  "executable": "jewishcal-poly.py",
+  "credits": [
+    {
+      "title": "Jewish Calendar Node Server",
+      "version": "1.0.0",
+      "author": "YS Law PC",
+      "email": "",
+      "wiki": "",
+      "description": "Exposes current Jewish calendar status (Shabbos, Yom Tov, Chol Hamoed, fasts, Chanukah, Rosh Chodesh, candle-lighting countdown) as drivers in EISY. Pulls calendar and zmanim data from hebcal.com."
+    }
+  ],
+  "requestId": true,
+  "configurationHelp": "POLYGLOT_CONFIG.md",
+  "logLevel": "INFO"
+}
